@@ -30,8 +30,8 @@ Q_FAIRMAT_ROLE = f'data.fairmat_role#{SCHEMA}'
 # App definition
 # ---------------------------------------------------------------------------
 fairmat_events_app = App(
-    label='FAIRmat Events',
-    path='fairmat-events',
+    label='FAIRmat Events Database',
+    path='fairmat-events-database',
     category='FAIRmat',
     description='Browse and filter FAIRmat events: talks, workshops, schools, conferences and more.',
     filters_locked={
@@ -167,7 +167,7 @@ fairmat_events_app = App(
 )
 
 app_entry_point = AppEntryPoint(
-    name='FAIRmatEventsApp',
-    description='Search and visualise FAIRmat events: talks, workshops, schools, conferences and more.',
+    name='FAIRmatEventsDatabaseApp',
+    description='Search and visualise the FAIRmat Events Database: talks, workshops, schools, conferences and more.',
     app=fairmat_events_app,
 )
