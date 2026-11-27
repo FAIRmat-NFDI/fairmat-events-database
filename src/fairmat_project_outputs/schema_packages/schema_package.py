@@ -6,7 +6,11 @@ if TYPE_CHECKING:
 
 from nomad.config import config
 from nomad.datamodel.data import ArchiveSection, Schema, UseCaseElnCategory
-from nomad.datamodel.metainfo.annotations import ELNAnnotation, ELNComponentEnum
+from nomad.datamodel.metainfo.annotations import (
+    ELNAnnotation,
+    ELNComponentEnum,
+    QuantityDisplayAnnotation,
+)
 from nomad.metainfo import (
     Datetime,
     MEnum,
@@ -277,11 +281,14 @@ class FAIRmatEvent(Schema):
         a_eln=ELNAnnotation(component=ELNComponentEnum.AutocompleteEditQuantity),
     )
 
+    # Hidden in the GUI rather than removed, so that existing archives that set it
+    # still load and reprocess without being regenerated.
     event_interaction_approach = Quantity(
         type=EVENT_INTERACTION_APPROACH,
         label='Interaction approach',
         description='How FAIRmat interacted with the community through this event.',
         a_eln=ELNAnnotation(component=ELNComponentEnum.EnumEditQuantity),
+        a_display=QuantityDisplayAnnotation(visible=False),
     )
 
     event_purpose = Quantity(
