@@ -131,7 +131,6 @@ where = ["src"]
 
 [project.entry-points.'nomad.plugin']
 schema_package_entry_point = "fairmat_project_outputs.schema_packages:schema_package_entry_point"
-normalizer_entry_point = "fairmat_project_outputs.normalizers:normalizer_entry_point"
 app_entry_point = "fairmat_project_outputs.apps:app_entry_point"
 
 
