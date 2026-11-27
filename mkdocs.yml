@@ -1,8 +1,8 @@
-site_name: fairmat-project-outputs
-site_description: A NOMAD plugin providing a unified schema for documenting and managing FAIRmat project outputs, including events and publications.
+site_name: fairmat-events-database
+site_description: A NOMAD plugin for the FAIRmat Events Database: the events FAIRmat organized, supported or took part in, their contributions, and other FAIRmat project outputs.
 site_author: Ahmed Mansour
 
-repo_url: https://github.com/foo/fairmat-project-outputs
+repo_url: https://github.com/FAIRmat-NFDI/fairmat-events-database
 edit_uri: ""
 
 nav:

@@ -12,8 +12,8 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "License :: OSI Approved :: MIT License",
 ]
-name = "fairmat-project-outputs"
-description = "A NOMAD plugin providing a unified schema for documenting and managing FAIRmat project outputs, including events and publications."
+name = "fairmat-events-database"
+description = "A NOMAD plugin for the FAIRmat Events Database: the events FAIRmat organized, supported or took part in, their contributions, and other FAIRmat project outputs."
 version = "0.1.0"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -31,7 +31,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/foo/fairmat-project-outputs"
+Repository = "https://github.com/FAIRmat-NFDI/fairmat-events-database"
 
 [project.optional-dependencies]
 dev = [
