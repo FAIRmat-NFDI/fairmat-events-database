@@ -1,6 +1,6 @@
-# fairmat-project-outputs
+# fairmat-events-database
 
-A NOMAD plugin providing a unified schema for documenting and managing FAIRmat project outputs, including events and publications.
+A NOMAD plugin for the FAIRmat Events Database: the events FAIRmat organized, supported or took part in, their contributions, and other FAIRmat project outputs.
 
 This `nomad` plugin was generated with `Cookiecutter` along with `@nomad`'s [`cookiecutter-nomad-plugin`](https://github.com/FAIRmat-NFDI/cookiecutter-nomad-plugin) template.
 
@@ -8,8 +8,8 @@ This `nomad` plugin was generated with `Cookiecutter` along with `@nomad`'s [`co
 
 If you want to develop locally this plugin, clone the project and in the plugin folder, create a virtual environment (you can use Python 3.10, 3.11 or 3.12):
 ```sh
-git clone https://github.com/foo/fairmat-project-outputs.git
-cd fairmat-project-outputs
+git clone https://github.com/FAIRmat-NFDI/fairmat-events-database.git
+cd fairmat-events-database
 python3.11 -m venv .pyenv
 . .pyenv/bin/activate
 ```
@@ -109,7 +109,7 @@ Read the [NOMAD plugin documentation](https://nomad-lab.eu/prod/v1/staging/docs/
 We now recommend using the dedicated [`nomad-distro-dev`](https://github.com/FAIRmat-NFDI/nomad-distro-dev) repository to simplify the process. Please refer to that repository for detailed instructions.
 
 ## Publish note
-In the [GitHub actions workflow](./.github/workflows/publish.yml) for publishing the fairmat-project-outputs plugin to PyPI, we commented out the `deploy` job . If you want to publish the plugin to `PyPI`, you need to set up your project in `PyPI`. There are several online tutorials on publishing a Python package to PyPI, e.g., [How to Publish a Python Package to PyPI](https://realpython.com/pypi-publish-python-package/). After that, you can uncomment the `deploy` job in the workflow file and push the changes to GitHub. The workflow will be triggered and the package will be published to `PyPI` when you create a new release on GitHub.
+In the [GitHub actions workflow](./.github/workflows/publish.yml) for publishing the fairmat-events-database plugin to PyPI, we commented out the `deploy` job . If you want to publish the plugin to `PyPI`, you need to set up your project in `PyPI`. There are several online tutorials on publishing a Python package to PyPI, e.g., [How to Publish a Python Package to PyPI](https://realpython.com/pypi-publish-python-package/). After that, you can uncomment the `deploy` job in the workflow file and push the changes to GitHub. The workflow will be triggered and the package will be published to `PyPI` when you create a new release on GitHub.
 
 ### Template update
 

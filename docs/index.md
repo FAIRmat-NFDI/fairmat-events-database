@@ -1,6 +1,6 @@
-# Welcome to the `fairmat-project-outputs` documentation
+# Welcome to the `fairmat-events-database` documentation
 
-A NOMAD plugin providing a unified schema for documenting and managing FAIRmat project outputs, including events and publications.
+A NOMAD plugin for the FAIRmat Events Database: the events FAIRmat organized, supported or took part in, their contributions, and other FAIRmat project outputs.
 
 ## Introduction
 
