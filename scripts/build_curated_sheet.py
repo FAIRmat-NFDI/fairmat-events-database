@@ -32,7 +32,7 @@ merged in with ``ID = new``, matching the convention already used by rows
 
 Usage::
 
-    uv run python packages/fairmat-project-outputs/scripts/build_curated_sheet.py
+    uv run python packages/fairmat-events-database/scripts/build_curated_sheet.py
 """
 
 from __future__ import annotations

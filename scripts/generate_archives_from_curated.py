@@ -12,7 +12,7 @@ one ``Contribution`` sub-section per contributing row.
 
 Usage::
 
-    uv run python packages/fairmat-project-outputs/scripts/generate_archives_from_curated.py
+    uv run python packages/fairmat-events-database/scripts/generate_archives_from_curated.py
 """
 
 from __future__ import annotations

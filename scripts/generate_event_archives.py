@@ -16,7 +16,7 @@ mapped is reported, never silently written.
 
 Usage (from the distro root)::
 
-    uv run python packages/fairmat-project-outputs/scripts/generate_event_archives.py
+    uv run python packages/fairmat-events-database/scripts/generate_event_archives.py
     uv run python .../generate_event_archives.py local/other.xlsx -o local/out
 
 Input and output live under ``local/`` on purpose: the sheet carries the names
