@@ -14,7 +14,7 @@ check that can be made locally is made here:
 
 Usage::
 
-    uv run python packages/fairmat-project-outputs/scripts/validate_archives.py [dir]
+    uv run python packages/fairmat-events-database/scripts/validate_archives.py [dir]
 """
 
 from __future__ import annotations

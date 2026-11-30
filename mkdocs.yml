@@ -1,5 +1,5 @@
 site_name: fairmat-events-database
-site_description: A NOMAD plugin for the FAIRmat Events Database: the events FAIRmat organized, supported or took part in, their contributions, and other FAIRmat project outputs.
+site_description: "A NOMAD plugin for the FAIRmat Events Database: the events FAIRmat organized, supported or took part in, their contributions, and other FAIRmat project outputs."
 site_author: Ahmed Mansour
 
 repo_url: https://github.com/FAIRmat-NFDI/fairmat-events-database
